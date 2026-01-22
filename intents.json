@@ -1,83 +1,84 @@
 {
   "intents": [
     {
-      "tag": "greeting",
+      "tag": "saludo",
       "patterns": [
-        "Hi",
-        "Hey",
-        "How are you",
-        "Is anyone there?",
-        "Hello",
-        "Good day"
+        "Hola",
+        "Buenas",
+        "¿Como estas?",
+        "Hay alguien aqui?",
+        "Como te encuentras",
+        "Buenos Dias"
       ],
       "responses": [
-        "Hey :-)",
-        "Hello, thanks for visiting",
-        "Hi there, what can I do for you?",
-        "Hi there, how can I help?"
+        "Hola :)",
+        "Hola, Gracias por visitarnos",
+        "Hola, En que puedo ayudarte",
+        "Hola, Cuentame que necesitas"
       ]
     },
     {
-      "tag": "goodbye",
-      "patterns": ["Bye", "See you later", "Goodbye"],
+      "tag": "despedida",
+      "patterns": ["Adiós", "Nos vemos luego", "Chao","Hasta Pronto", "Hasta mañana"],
       "responses": [
-        "See you later, thanks for visiting",
-        "Have a nice day",
-        "Bye! Come back again soon."
+        "Hasta luego, Gracias por venir",
+        "Que tengas un buen día",
+        "¡Adios!, Vuelva Pronto",
+        "Fue un gusto conocerlo"
       ]
     },
     {
-      "tag": "thanks",
-      "patterns": ["Thanks", "Thank you", "That's helpful", "Thank's a lot!"],
-      "responses": ["Happy to help!", "Any time!", "My pleasure"]
+      "tag": "agradecimiento",
+      "patterns": ["Gracias", "Muchas gracias", "Eso ayuda mucho", "¡Mil gracias!"],
+      "responses": ["¡De nada!", "¡Con gusto!", "Es un placer ayudar."]
     },
     {
-      "tag": "items",
+      "tag": "articulos",
       "patterns": [
-        "Which items do you have?",
-        "What kinds of items are there?",
-        "What do you sell?"
+        "¿Qué artículos tienen?",
+        "¿Qué productos venden?",
+        "¿Qué opciones hay?"
       ],
       "responses": [
-        "We sell coffee and tea",
-        "We have coffee and tea"
+        "Vendemos café y té.",
+        "Tenemos una variedad de café y té."
       ]
     },
     {
-      "tag": "payments",
+      "tag": "pagos",
       "patterns": [
-        "Do you take credit cards?",
-        "Do you accept Mastercard?",
-        "Can I pay with Paypal?",
-        "Are you cash only?"
+        "¿Aceptan tarjetas de crédito?",
+        "¿Puedo pagar con Mastercard?",
+        "¿Aceptan Paypal?",
+        "¿Es solo efectivo?"
       ],
       "responses": [
-        "We accept VISA, Mastercard and Paypal",
-        "We accept most major credit cards, and Paypal"
+        "Aceptamos VISA, Mastercard y Paypal.",
+        "Aceptamos la mayoría de las tarjetas de crédito principales y Paypal."
       ]
     },
     {
-      "tag": "delivery",
+      "tag": "envio",
       "patterns": [
-        "How long does delivery take?",
-        "How long does shipping take?",
-        "When do I get my delivery?"
+        "¿Cuánto tarda el envío?",
+        "¿Cuánto demora la entrega?",
+        "¿Cuándo llega mi pedido?"
       ],
       "responses": [
-        "Delivery takes 2-4 days",
-        "Shipping takes 2-4 days"
+        "La entrega tarda de 2 a 4 días hábiles.",
+        "El envío demora aproximadamente entre 2 y 4 días."
       ]
     },
     {
-      "tag": "funny",
+      "tag": "bromas",
       "patterns": [
-        "Tell me a joke!",
-        "Tell me something funny!",
-        "Do you know a joke?"
+        "¡Cuéntame un chiste!",
+        "¿Sabes algo gracioso?",
+        "Dime una broma"
       ],
       "responses": [
-        "Why did the hipster burn his mouth? He drank the coffee before it was cool.",
-        "What did the buffalo say when his son left for college? Bison."
+        "¿Por qué los pájaros vuelan hacia el sur? ¡Porque caminar sería muy cansado!",
+        "¿Qué le dice un jaguar a otro jaguar? Jaguar you?"
       ]
     }
   ]
